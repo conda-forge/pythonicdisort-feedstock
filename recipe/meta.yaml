@@ -1,4 +1,4 @@
-{% set version = "1.9" %}
+{% set version = "2.0.1" %}
 
 package:
   name: pythonicdisort
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/p/pythonicdisort/pythonicdisort-{{ version }}.tar.gz
-  sha256: c12c1f8e0032f57dd227ec3ab120eec336694537acfbbe2df0d60f0c09a470a2
+  sha256: 81ed3ce047fe84c33b7a7fffe910b10a4bf0ce902d27de1da8bf8b508f884610
 
 build:
   noarch: python
